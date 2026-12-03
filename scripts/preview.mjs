@@ -44,7 +44,7 @@ body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 -apple-system,B
 ${html}
 </article></div>
 <script>
-// GitHub gives each heading an id and sends a link such as #find-the-cursor to it. This does the same for the preview.
+// GitHub gives each heading an id and sends a link such as #props to it. This does the same for the preview.
 const slug = (text) => text.trim().toLowerCase().replace(/[^\\w\\- ]/g, '').replace(/ /g, '-');
 for (const h of document.querySelectorAll('.md h2,.md h3')) h.id = 'user-content-' + slug(h.textContent);
 addEventListener('click', (event) => {
